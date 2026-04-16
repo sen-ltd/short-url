@@ -87,3 +87,10 @@ composer test
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/short-url/
+- 📝 dev.to: https://dev.to/sendotltd/a-portfolio-sized-url-shortener-in-300-lines-of-php-3i22
+<!-- /sen-publish:links -->
